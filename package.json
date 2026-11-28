@@ -1,0 +1,28 @@
+{
+  "name": "tetrio-3ds",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Unofficial TETR.IO client for Nintendo 3DS/2DS (QuickJS + citro2d). Protocol + engine from tetrio-tui (MIT).",
+  "license": "MIT",
+  "scripts": {
+    "build": "bash build.sh",
+    "bundle": "node tools/bundle.mjs",
+    "gfx": "node tools/gen_gfx.mjs",
+    "typecheck": "tsc -p .",
+    "clean": "bash build.sh clean",
+    "serve-cia": "node tools/serve-cia.mjs",
+    "meta": "node tools/gen_meta.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.24.0",
+    "qrcode": "^1.5.4",
+    "typescript": "^5.6.3",
+    "ws": "^8.18.0"
+  },
+  "dependencies": {
+    "buffer": "^6.0.3",
+    "events": "^3.3.0",
+    "msgpackr": "^1.11.2"
+  }
+}

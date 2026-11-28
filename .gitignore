@@ -1,0 +1,12 @@
+node_modules/
+build/
+*.elf
+*.smdh
+*.3dsx
+*.cia
+*.map
+.harness-sd/
+romfs/app.js
+romfs/gfx/
+dist/
+tools/bin/

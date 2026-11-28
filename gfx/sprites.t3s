@@ -1,0 +1,9 @@
+--atlas -f rgba8888 -z auto
+bg_top.png
+bg_bottom.png
+logo.png
+bubble.png
+sparkle.png
+tetrio_wordmark.png
+tetrio_wordmark_dark.png
+tetrio_league.png
